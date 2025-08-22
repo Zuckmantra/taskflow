@@ -1,0 +1,23 @@
+{
+  "name": "taskflow",
+  "version": "1.0.0",
+  "description": "Control de tareas ",
+  "keywords": [
+    "taskflow"
+  ],
+  "homepage": "https://github.com/Zuckmantra/taskflow#readme",
+  "bugs": {
+    "url": "https://github.com/Zuckmantra/taskflow/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zuckmantra/taskflow.git"
+  },
+  "license": "ISC",
+  "author": "Harold Gomez",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
